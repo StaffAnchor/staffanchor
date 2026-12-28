@@ -41,6 +41,7 @@ const Footer = () => {
     ],
     company: [
       { name: 'About Us', href: '/about-us' },
+      { name: 'Partner Network (for recruiters)', href: 'https://vendors.staffanchor.com', external: true },
     ],
     resources: [
       { name: 'Blog & Insights', href: '/blog' },
